@@ -27,10 +27,10 @@ Content goes here...
 
 ## Assets
 **Ships sprite**
-Battleship (4x1)
-Cruiser (3x1) - 2
-Destroyer (2x1) - 3
-Submarines (1x1) - 4
+1. 1 Battleship (4x1)
+2. 2 Cruisers (3x1) 
+3. 3 Destroyers (2x1) 
+4. 4 Submarines (1x1) 
 
 **Game Board**
 10 x 10 Grid Board

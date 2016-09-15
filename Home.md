@@ -1,6 +1,6 @@
 # Battleships
 ## Table of Contents
-* [[Team Members|Team Members]]
+* [Team Members](#team-members)
 * [[Gameplay Overview|Gameplay Overview]]
 * [[Game Flow|Game Flow]]
 * [[User Interface|User Interface]]

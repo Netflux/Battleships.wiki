@@ -1,29 +1,29 @@
 # Battleships
 ## Table of Contents
 * [Team Members](#team-members)
-* [[Gameplay Overview|Gameplay Overview]]
-* [[Game Flow|Game Flow]]
-* [[User Interface|User Interface]]
-* [[Gameplay|Gameplay]]
-* [[Assets|Assets]]
+* [Gameplay Overview](#gameplay-overview)
+* [Game Flow](#game-flow)
+* [User Interface](#user-interface)
+* [Gameplay](#gameplay)
+* [Assets](#assets)
 
-## [Team Members]
+## Team Members
 1. Kevin Thomas Chew
 2. Leslie Ling Yie Jiet
 3. Victor Lim Yong Cheng
 4. Timothy Chong Kah Sheng
 
-## [Gameplay Overview]
+## Gameplay Overview
 Content goes here...
 
-## [Game Flow]
+## Game Flow
 Content goes here...
 
-## [User Interface]
+## User Interface
 Content goes here...
 
-## [Gameplay]
+## Gameplay
 Content goes here...
 
-## [Assets]
+## Assets
 Content goes here...

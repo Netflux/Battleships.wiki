@@ -18,10 +18,24 @@ Battleships is a turn-based game which accomodates two players. The two players 
 
 The main target platform will be Microsoft Windows, with considerations for Linux operating systems if time permits.
 
-The visual and audio style incorporates semi-realistic elements while adopting a touch of cartoon themes to provide a casual experience. 
+The visual and audio style incorporates semi-realistic elements while adopting a touch of cartoon themes to provide a casual yet satisfying experience.
 
 ## Game Flow
+### Game Flow Chart
 [[images/GameFlow.png]]
+
+The following are sample screenshots that reflect the flow chart as shown above. These are provided as guidelines for the overall design.
+
+### Main Menu Screen - Type 1
+[[images/GameFlowScreen1.jpg]]
+### Main Menu Screen - Type 2
+[[images/GameFlowScreen2.jpg]]
+### Gameplay Screen
+[[images/GameFlowScreen3.jpg]]
+### Highscore Screen
+[[images/GameFlowScreen4.jpg]]
+### Game Result Screen
+[[images/GameFlowScreen5.jpg]]
 
 ## User Interface
 Content goes here...

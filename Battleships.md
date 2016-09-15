@@ -30,11 +30,21 @@ Content goes here...
 Content goes here...
 
 ## Assets
-**Ships sprite**
-1. 1 Battleship (4x1)
-2. 2 Cruisers (3x1)
-3. 3 Destroyers (2x1)
-4. 4 Submarines (1x1)
+**Ships sprite**  
+1 Carrier (5x1)  
+1 Battleship (4x1)  
+2 Cruisers (3x1)  
+3 Destroyers (2x1)   
+4 Submarines (1x1)  
+[Sprites](http://imgur.com/a/77G9R) via [wyrdysm](http://www.wyrdysm.com/phpBB3/viewtopic.php?f=11&t=201&start=75)
 
-**Game Board**
-10 x 10 Grid Board
+**Game Board**  
+10 x 10 Grid Board  
+via [PE](http://www.pinoyexchange.com/wp-content/uploads/2012/04/BattleshipGameboard.jpg)
+
+**Sounds**  
+Background music during the game run-time  
+SFX for when a ship is destroyed/sunk  
+SFX for ship attack/ shots fired by the battleships  
+via [soundbible](http://soundbible.com/tags-battleship.html)
+

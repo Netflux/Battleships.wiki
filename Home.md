@@ -26,4 +26,13 @@ Content goes here...
 Content goes here...
 
 ## Assets
-Content goes here...
+**Ships sprite**
+Battleship (4x1)
+Cruiser (3x1) - 2
+Destroyer (2x1) - 3
+Submarines (1x1) - 4
+
+**Game Board**
+10 x 10 Grid Board
+
+

@@ -15,7 +15,9 @@
 
 ## Gameplay Overview
 Battleships is a turn-based game which accomodates two players. The two players go head-to-head in an attempt to destroy their opponents fleet of ships.
+
 The main target platform will be Microsoft Windows, with considerations for Linux operating systems if time permits.
+
 The visual and audio style incorporates semi-realistic elements while adopting a touch of cartoon themes to provide a casual experience. 
 
 ## Game Flow

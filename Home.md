@@ -17,7 +17,7 @@
 Content goes here...
 
 ## Game Flow
-![Game Flow](images/GameFlow.png)
+[[images/GameFlow.png]]
 
 ## User Interface
 Content goes here...

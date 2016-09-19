@@ -39,7 +39,9 @@ The following are sample screenshots that reflect the flow chart as shown above.
 
 ## User Interface
 ![](https://cloud.githubusercontent.com/assets/22070823/18634787/1c2b100a-7eb5-11e6-855c-07572d8c3986.jpg)
-
+![](https://cloud.githubusercontent.com/assets/22070823/18634808/301dd5fc-7eb5-11e6-919f-9fd87ad14040.jpg)
+![](https://cloud.githubusercontent.com/assets/22070823/18634809/30534818-7eb5-11e6-9426-2f5b31a10da7.jpg)
+![](https://cloud.githubusercontent.com/assets/22070823/18634810/30bd7698-7eb5-11e6-8ca7-ca3917988422.jpg)
 
 ## Gameplay
 **Object Of The Game:**

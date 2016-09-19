@@ -38,6 +38,8 @@ The following are sample screenshots that reflect the flow chart as shown above.
 [[images/GameFlowScreen5.jpg]]
 
 ## User Interface
+Below are the explanation of few basic things we will include in our user interface design.
+
 ### Main Menu Interface
 ![](https://cloud.githubusercontent.com/assets/22070823/18634787/1c2b100a-7eb5-11e6-855c-07572d8c3986.jpg)
 
@@ -62,10 +64,8 @@ _This part will show the time that each particular player has_
 **F**- Game board ||
 _This part is where both of the player place their shots_
 
-**G**- Control Hotkeys
+**G**- Control Hotkeys ||
 _This part to show players the Hotkeys they are using. eg. Attack Key, Move Key or etc_
-
-**[Not shown on the screenshot]**
 
 ![](https://cloud.githubusercontent.com/assets/22070823/18634809/30534818-7eb5-11e6-9426-2f5b31a10da7.jpg)
 H- Summary of the game ||

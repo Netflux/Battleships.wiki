@@ -51,18 +51,26 @@ _The option button will direct user to have changes on bgm music, effect sounds 
 -Help button, Exit button
 
 ![](https://cloud.githubusercontent.com/assets/22070823/18634808/301dd5fc-7eb5-11e6-919f-9fd87ad14040.jpg)
-C- Player's Name
-D- Numbers of Shots
-E- Timer  
-F- Game board
-G- Control Hotkeys
+**C**- Player's Name
+
+**D**- Numbers of Shots ||
+_This part will shows the numbers of shots a particular player has used or not used._
+
+**E**- Timer ||
+_This part will show the time that each particular player has_
+
+**F**- Game board ||
+_This part is where both of the player place their shots_
+
+**G**- Control Hotkeys
+_This part to show players the Hotkeys they are using. eg. Attack Key, Move Key or etc_
 
 **[Not shown on the screenshot]**
--Pause button
--Exit button
 
 ![](https://cloud.githubusercontent.com/assets/22070823/18634809/30534818-7eb5-11e6-9426-2f5b31a10da7.jpg)
-H- Summary of the game
+H- Summary of the game ||
+_This part will show the player's game summary which includes, number of shots used, missed target, boat destroyed and etc_
+
 I- Mini directory
 
 ![](https://cloud.githubusercontent.com/assets/22070823/18634810/30bd7698-7eb5-11e6-8ca7-ca3917988422.jpg)

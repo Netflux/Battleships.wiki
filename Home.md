@@ -38,7 +38,8 @@ The following are sample screenshots that reflect the flow chart as shown above.
 [[images/GameFlowScreen5.jpg]]
 
 ## User Interface
-Content goes here...
+[url=http://postimg.org/image/rhtoq3hzx/][img]http://s22.postimg.org/rhtoq3hzx/UI1.jpg[/img][/url]
+
 
 ## Gameplay
 **Object Of The Game:**

@@ -38,7 +38,7 @@ The following are sample screenshots that reflect the flow chart as shown above.
 [[images/GameFlowScreen5.jpg]]
 
 ## User Interface
-![](file:///C:/Users/User/Desktop/UI1.jpg)
+
 
 
 ## Gameplay

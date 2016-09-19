@@ -38,7 +38,7 @@ The following are sample screenshots that reflect the flow chart as shown above.
 [[images/GameFlowScreen5.jpg]]
 
 ## User Interface
-
+![](https://cloud.githubusercontent.com/assets/22070823/18634787/1c2b100a-7eb5-11e6-855c-07572d8c3986.jpg)
 
 
 ## Gameplay

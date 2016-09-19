@@ -38,10 +38,32 @@ The following are sample screenshots that reflect the flow chart as shown above.
 [[images/GameFlowScreen5.jpg]]
 
 ## User Interface
+### Main Menu Interface
 ![](https://cloud.githubusercontent.com/assets/22070823/18634787/1c2b100a-7eb5-11e6-855c-07572d8c3986.jpg)
+A- Play button
+B- Option button (Settings)
+
+**[Not shown on the screenshot]**
+-Help button
+-Exit button
+
 ![](https://cloud.githubusercontent.com/assets/22070823/18634808/301dd5fc-7eb5-11e6-919f-9fd87ad14040.jpg)
+C- Player's Name
+D- Numbers of Shots
+E- Timer  
+F- Game board
+G- Control Hotkeys
+
+**[Not shown on the screenshot]**
+-Pause button
+-Exit button
+
 ![](https://cloud.githubusercontent.com/assets/22070823/18634809/30534818-7eb5-11e6-9426-2f5b31a10da7.jpg)
+H- Summary of the game
+I- Mini directory
+
 ![](https://cloud.githubusercontent.com/assets/22070823/18634810/30bd7698-7eb5-11e6-8ca7-ca3917988422.jpg)
+This screenshot shows the high scores of the players recorded from the previous games. 
 
 ## Gameplay
 **Object Of The Game:**

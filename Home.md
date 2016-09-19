@@ -42,11 +42,13 @@ The following are sample screenshots that reflect the flow chart as shown above.
 ![](https://cloud.githubusercontent.com/assets/22070823/18634787/1c2b100a-7eb5-11e6-855c-07572d8c3986.jpg)
 
 **A**- Play button
-B - Option button (Settings)
+The play button will direct user to start the game.
+
+**B** - Option button (Settings)
+The option button will direct user to have changes on bgm music, effect sounds and etc.
 
 **[Not shown on the screenshot]**
--Help button
--Exit button
+-Help button, Exit button
 
 ![](https://cloud.githubusercontent.com/assets/22070823/18634808/301dd5fc-7eb5-11e6-919f-9fd87ad14040.jpg)
 C- Player's Name

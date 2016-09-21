@@ -77,26 +77,7 @@ I- Mini directory
 This screenshot shows the high scores of the players recorded from the previous games. 
 
 ## Gameplay
-**Object Of The Game:**
 
-Be the first to sink all 5 of your opponent's ships
-
-**Contents**
-
-Each player is given 5 different ships. Each ship has a name and the amount of space it takes on the board.
-The carrier requires 5 spaces,the battleship requires 4 spaces, the cruiser also require 4 spaces, the submarine requires 3 spaces and last but not least the destroyer requires 2 spaces.
-
-The board has 10 rows and columns for each player. The rows are given alphabetic values to identify its position while the columns are given numeric values. During the game, you are able to see both yours and your opponent's board however you are only able to see your own ships on your side of the board.
-
-To identify a specific position, you call out the row's alphabet and the column's numeric value.
-![](http://i.stack.imgur.com/nkNda.png)
-
-e.g. In the image above the red cell's position is B2.
-
-**Rules**
-
-At the beginning of the game, each player gets to choose where to place all 5 of their ships on their side of the board.
-A coin is tossed to determine which player starts the game first after both players has finished placing all their ships on the board. On your turn, call out a position on the board where you think your opponent's ship may be. The position called out by you will turn either green or red on the opponents board. It would turn green if is a miss whereas it would turn red if it is a hit. The game will repeat its process until a player manages to sink all 5 of the opponent's ships.
 
 ## Assets
 **Ships sprite**  

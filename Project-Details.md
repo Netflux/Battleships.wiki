@@ -4,6 +4,7 @@
 * [Tools for converting VB to C-Sharp](#tools-for-converting-vb-to-c-sharp)
 * [Coding Standards](#coding-standards)
 * [List of all Files](#list-of-all-files)
+* [Potential Features](#potential-features)
 
 ## Functional Issues 
 1. Unable to place battleship, randomly placed, not according to player's wishes.  
@@ -13,6 +14,9 @@
 5. Only able to enter up to 2 characters on the high score while displaying 3 in the high score list.  
 6. When placing battleship (5x1), error message of unable to place it on board due to unable to fit, game is also unable to start thereafter  
 7. No back button to navigate to the main menu.  
+8. Player and AI may destroy an entire ship in one turn if it hits something which are not according to the game rules.  
+9. Players are not able to key in their scores if they lose their game.  
+10. Changes that have been made to the ships' placement during pre-game does not show in-game  
 
 ## Working Sections
 1. AI working successfully  
@@ -114,4 +118,8 @@ The coding standards are based on the [Microsoft C# Coding Convention](https://m
 - Tile knows its locations on the grid, if it is a ship and if it has been shot before.
 
 26) TileView.vb
-- Displays the values that are visable for a give tile.
+- Displays the values that are visable for a give tile.  
+  
+## Potential Features  
+1. Increase the board size from 10x10 to maybe 12x12 or 15x15  
+2. Tells the player what enemy ship did it hit instead of telling the player it 'hits something' when the player lands a hit.  

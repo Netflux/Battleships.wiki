@@ -3,6 +3,7 @@
 * [Working Sections](#working-sections)
 * [Tools for converting VB to C-Sharp](#tools-for-converting-vb-to-c-sharp)
 * [Coding Standards](#coding-standards)
+* [List of all Files](#list-of-all-files)
 
 ## Functional Issues 
 1. Unable to place battleship, randomly placed, not according to player's wishes.  
@@ -35,3 +36,82 @@ The best option would be to use the cloud-based converter from Telerik due to co
 
 ## Coding Standards
 The coding standards are based on the [Microsoft C# Coding Convention](https://msdn.microsoft.com/en-us/library/ff926074.aspx). Besides that, the default coding format provided by Xamarin is used to ensure consistency and ease-of-implementation.
+
+##List of all Files
+1) DeploymentController.vb
+- Controls player actions during the deployment phase of the game.
+
+2) DiscoveryController.vb
+- Handles the battle phase of the game.
+
+3) EndingGameController.vb
+- Responsible for managing interactions at the end of the game.
+
+4) GameController.vb
+- Manages user input, controlling the game, and displaying the current state of the game.
+
+5) GameLogic.vb
+- Opens a new graphics window, load resources, loop the game, and finally end the game.
+
+6) GameResources.vb
+- Stores fonts, images, background, ships, and sound, the resources required for the game.
+
+7) GameState.vb
+- Represents the state of the gameplay. This is used to control the actions and view displayed to the player.
+
+8) HighScoreController.vb
+- Controls the displaying and collecting of high score datas.
+
+9) MenuController.vb
+- Handles the drawing and user interactions from the menus in the game, including main menu, game menu and the settings menu.
+
+10) UtilityFunctions.vb
+- Stores utility methods for drawing and interactions with the mouse.
+
+11) AIHardPlayer.vb
+- This is an AI player. This AI will know the directions of ships when it has found 2 ship tiles and will try to destroy the ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
+
+12) AIMediumPlayer.vb
+- This is an AI player. This AI will try and destroy a ship if it has found a ship. It is also a simpler version of the AIHardPlayer.
+
+13) AIOption.vb
+- Shows different AI levels
+
+14) AIPlayer.vb
+- The AIPlayer is an AI player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
+
+15) AttackResult.vb
+- Shows the result after a shot has been made.
+
+16) BattleShipsGame.vb
+- It adds both players to the game and make sure that both player's ships are deployed before starting the game. It also allows players to shoot and swap turns between players. It will also check if players are destroyed
+
+17) Direction.vb
+- Direction of the ship can be oriented in this file
+
+18) ISeaGrid.vb
+- This file contains the interface of a grid. This allows each player to see and attack their opponent's grid.
+
+19) Player.vb
+- Player has its own grid and grid of their enemy. It can also check if all ships are deployed and if all ships are destroyed. A player can also attach.
+
+20) ResultOfAttack.vb
+- Shows result of an attack
+
+21) SeaGrid.vb
+- It is the grid shown at the deployment phase of the game.
+
+22) SeaGridAdapter.vb
+- Allows for the change in a sea grid view. Whenever a ship is presented, it changes the view into a sea tile instead of a ship tile.
+
+23) Ship.vb
+- Stores details of each ship including name, size, number of hits taken and its location.
+
+24) ShipName.vb
+- Stores names of all the ships in the game.
+
+25) Tile.vb
+- Tile knows its locations on the grid, if it is a ship and if it has been shot before.
+
+26) TileView.vb
+- Displays the values that are visable for a give tile.

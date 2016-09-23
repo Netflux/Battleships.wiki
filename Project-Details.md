@@ -121,5 +121,7 @@ The coding standards are based on the [Microsoft C# Coding Convention](https://m
 - Displays the values that are visable for a give tile.  
   
 ## Potential Features  
-1. Increase the board size from 10x10 to maybe 12x12 or 15x15  
+1. Increase the board size from 10x10 to maybe 12x12 or 15x15.
 2. Tells the player what enemy ship did it hit instead of telling the player it 'hits something' when the player lands a hit.  
+3. Display the player score at the end of the game.
+4. Add sound effects as feedback for the player

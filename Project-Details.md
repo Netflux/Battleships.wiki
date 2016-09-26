@@ -4,6 +4,7 @@
 * [Tools for converting VB to C-Sharp](#tools-for-converting-vb-to-c-sharp)
 * [Coding Standards](#coding-standards)
 * [List of all Files](#list-of-all-files)
+* [List of Unused Files](#list-of-unused-files)
 * [Potential Features](#potential-features)
 
 ## Functional Issues 
@@ -118,7 +119,14 @@ The coding standards are based on the [Microsoft C# Coding Convention](https://m
 - Tile knows its locations on the grid, if it is a ship and if it has been shot before.
 
 26) TileView.vb
-- Displays the values that are visable for a give tile.  
+- Displays the values that are visible for a give tile.  
+
+## List of Unused Files
+1)ShipName.vb
+- It isn't required because Ship.vb already stores the name of each ships.
+
+2)ResultOfAttack.vb
+- It isn't required because there is a similar file called AttackResult.vb
   
 ## Potential Features  
 1. Increase the board size from 10x10 to maybe 12x12 or 15x15.

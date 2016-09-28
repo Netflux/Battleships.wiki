@@ -2,9 +2,10 @@
 * [Functional Issues](#functional-issues)
 * [Working Sections](#working-sections)
 * [Tools for converting VB to C-Sharp](#tools-for-converting-vb-to-c-sharp)
-* [Coding Standards](#coding-standards)
 * [List of all Files](#list-of-all-files)
 * [List of Unused Files](#list-of-unused-files)
+* [Coding Standards](#coding-standards)
+* [TODO, BUG, FIXME comments] (#TODO-BUG-FIXME-comments)
 * [Potential Features](#potential-features)
 
 ## Functional Issues 
@@ -128,6 +129,10 @@ The coding standards are based on the [Microsoft C# Coding Convention](https://m
 2)ResultOfAttack.vb
 - It isn't required because there is a similar file called AttackResult.vb
   
+
+## TODO BUG FIXME comments  
+
+
 ## Potential Features  
 1. Increase the board size from 10x10 to maybe 12x12 or 15x15.
 2. Tells the player what enemy ship did it hit instead of telling the player it 'hits something' when the player lands a hit.  

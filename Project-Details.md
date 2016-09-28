@@ -5,7 +5,7 @@
 * [List of all Files](#list-of-all-files)
 * [List of Unused Files](#list-of-unused-files)
 * [Coding Standards](#coding-standards)
-* [TODO, BUG, FIXME comments] (#TODO-BUG-FIXME-comments)
+* [TODO, BUG, FIXME comments] (#todo-bug-fixme-comments)
 * [Potential Features](#potential-features)
 
 ## Functional Issues 

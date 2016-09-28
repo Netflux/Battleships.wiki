@@ -131,7 +131,8 @@ The coding standards are based on the [Microsoft C# Coding Convention](https://m
   
 
 ## TODO BUG FIXME comments  
-
+Below are the codes that marked as comment and it is doubt that it should be FIXED.
+![DeplomentController](https://cloud.githubusercontent.com/assets/22070823/18917323/242279b2-85ca-11e6-8f56-a0589192e987.png) 
 
 ## Potential Features  
 1. Increase the board size from 10x10 to maybe 12x12 or 15x15.

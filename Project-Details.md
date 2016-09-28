@@ -132,13 +132,9 @@ The coding standards are based on the [Microsoft C# Coding Convention](https://m
 
 ## TODO BUG FIXME comments  
 Below are the codes that marked as comment and it is doubt that it should be FIXED.
-FIX 1 : 
 ![DeplomentController](https://cloud.githubusercontent.com/assets/22070823/18917323/242279b2-85ca-11e6-8f56-a0589192e987.png) 
-FIX 2 : 
 ![GameController](https://cloud.githubusercontent.com/assets/22070823/18917327/2590efb8-85ca-11e6-9bac-6da7732546a7.png)
-FIX 3 : 
 ![MenuController](https://cloud.githubusercontent.com/assets/22070823/18917329/26d3816a-85ca-11e6-9fe3-f2d57688d497.png)
-FIX 4 : 
 ![UltilityFunctions](https://cloud.githubusercontent.com/assets/22070823/18917336/29929eae-85ca-11e6-9b17-fc3bd3024335.png)
 
 

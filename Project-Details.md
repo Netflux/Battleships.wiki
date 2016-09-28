@@ -141,8 +141,8 @@ Below are the codes that marked as comment and it is doubt that it should be FIX
 
 ## Amount of documented code
 All the files below has been documented well.
-1. DeploymentController.vb
-2. DiscoveryController.vb
+* DeploymentController.vb
+* DiscoveryController.vb
 
 
 Additional Comments needed in these following files:

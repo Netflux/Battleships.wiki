@@ -171,7 +171,8 @@ Additional Comments needed in these following files:
 1) GameResources.vb
 2) UltilityFunction.vb
 
-Please refer to * section above [TODO, BUG, FIXME comments] (#todo-bug-fixme-comments)
+Please refer to section above [TODO, BUG, FIXME comments] (#todo-bug-fixme-comments)
+Amendment need to be done for those code marked as comment 
 
 ## Potential Features  
 1. Increase the board size from 10x10 to maybe 12x12 or 15x15.

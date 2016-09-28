@@ -6,6 +6,7 @@
 * [List of Unused Files](#list-of-unused-files)
 * [Coding Standards](#coding-standards)
 * [TODO, BUG, FIXME comments] (#todo-bug-fixme-comments)
+* [Amount of documented code] (#amount-of-documented-code)
 * [Potential Features](#potential-features)
 
 ## Functional Issues 
@@ -137,6 +138,7 @@ Below are the codes that marked as comment and it is doubt that it should be FIX
 ![MenuController](https://cloud.githubusercontent.com/assets/22070823/18917329/26d3816a-85ca-11e6-9fe3-f2d57688d497.png)
 ![UltilityFunctions](https://cloud.githubusercontent.com/assets/22070823/18917336/29929eae-85ca-11e6-9b17-fc3bd3024335.png)
 
+## Amount of documented code
 
 
 ## Potential Features  

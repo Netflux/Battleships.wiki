@@ -138,8 +138,16 @@ Below are the codes that marked as comment and it is doubt that it should be FIX
 ![MenuController](https://cloud.githubusercontent.com/assets/22070823/18917329/26d3816a-85ca-11e6-9fe3-f2d57688d497.png)
 ![UltilityFunctions](https://cloud.githubusercontent.com/assets/22070823/18917336/29929eae-85ca-11e6-9b17-fc3bd3024335.png)
 
-## Amount of documented code
 
+## Amount of documented code
+All the files below has been documented well.
+1. DeploymentController.vb
+2. DiscoveryController.vb
+
+
+Additional Comments needed in these following files:
+1) GameResources.vb
+2) UltilityFunction.vb
 
 ## Potential Features  
 1. Increase the board size from 10x10 to maybe 12x12 or 15x15.

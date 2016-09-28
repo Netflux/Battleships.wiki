@@ -168,8 +168,8 @@ All the files below has been documented well.
 * TitleView.vb
 
 Additional Comments needed in these following files:
-1. GameResources.vb
-2. UltilityFunction.vb
+* GameResources.vb
+* UltilityFunction.vb
 
 Please refer to section above [TODO, BUG, FIXME comments] (#todo-bug-fixme-comments). Amendment need to be done for those code marked as comment 
 

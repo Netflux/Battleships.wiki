@@ -143,7 +143,29 @@ Below are the codes that marked as comment and it is doubt that it should be FIX
 All the files below has been documented well.
 * DeploymentController.vb
 * DiscoveryController.vb
-
+* EndingGameController.vb
+* GameController.vb
+* GameLogic.vb
+* GameState.vb
+* HighSCoreController.vb
+* MenuController.vb
+* UltilityFunctions.vb
+* AIHardPlayer.vb
+* AIMediumPlayer.vb
+* AIOption.vb
+* AIPlayer.vb
+* AttackResult.vb
+* battleShipsGame.vb
+* Direction.vb
+* ISeaGrid.vb
+* Player.vb
+* ResultOFAttack.vb
+* SeaGrid.vb
+* SeaGridAdapter.vb
+* Ship.vb
+* ShipName.vb
+* Title.vb
+* TitleView.vb
 
 Additional Comments needed in these following files:
 1) GameResources.vb

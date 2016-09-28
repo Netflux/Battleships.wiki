@@ -147,7 +147,7 @@ All the files below has been documented well.
 * GameController.vb
 * GameLogic.vb
 * GameState.vb
-* HighSCoreController.vb
+* HighScoreController.vb
 * MenuController.vb
 * UltilityFunctions.vb
 * AIHardPlayer.vb
@@ -155,11 +155,11 @@ All the files below has been documented well.
 * AIOption.vb
 * AIPlayer.vb
 * AttackResult.vb
-* battleShipsGame.vb
+* BattleShipsGame.vb
 * Direction.vb
 * ISeaGrid.vb
 * Player.vb
-* ResultOFAttack.vb
+* ResultOfAttack.vb
 * SeaGrid.vb
 * SeaGridAdapter.vb
 * Ship.vb
